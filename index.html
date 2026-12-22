@@ -1,97 +1,103 @@
-
-<!DOCTYPE html>
+﻿<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Portfolio of a Computer Science student showcasing web development projects and practical digital skills.">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Tobiloba Emmanuel — Computer Science student and web developer building responsive web applications, full-stack e-commerce and user-centred digital experiences.">
+  <meta name="theme-color" content="#0a1020">
+  <meta property="og:title" content="Tobiloba Emmanuel | Web Developer">
+  <meta property="og:description" content="Explore my projects, technical skills and experience.">
+  <meta property="og:type" content="website">
   <title>Tobiloba Emmanuel | Web Developer</title>
   <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
-  <header>
-    <h1>Tobiloba Emmanuel</h1>
-    <p>Computer Science Student | Web Developer | UI/UX Enthusiast</p>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="container nav" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Tobiloba Emmanuel, home"><span class="brand-mark">TE<span>.</span></span><span>Tobiloba Emmanuel</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" hidden>Menu</button>
+      <div class="nav-links" id="nav-links">
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact" class="nav-contact">Contact</a>
+      </div>
+    </nav>
   </header>
-
-  <main>
-    <section>
-      <h2>About Me</h2>
-      <p>
-        I am a Computer Science student at the University of Ibadan
-        building practical web applications and user-friendly digital
-        experiences. I enjoy learning through projects and solving
-        everyday problems with technology.
-      </p>
+  <main id="main">
+    <section id="home" class="hero container">
+      <div class="hero-content">
+        <p class="eyebrow"><span class="status-dot"></span> Web developer · Computer Science student</p>
+        <h1>Hi, I’m <span>Tobiloba<br class="desktop-break"> Emmanuel.</span></h1>
+        <p class="hero-subtitle">I build useful digital products with thoughtful design and reliable functionality.</p>
+        <p class="hero-description">From e-commerce platforms to management systems, I enjoy transforming real-world problems into responsive web applications.</p>
+        <div class="actions">
+          <a class="button primary" href="#projects">Explore my work <span aria-hidden="true">↘</span></a>
+          <a class="button secondary" href="https://github.com/TERRYKRIZZ" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <a class="hero-preview" href="#nexora">
+        <div class="preview-bar"><span class="window-dots"><i></i><i></i><i></i></span><span>Featured project</span><span aria-hidden="true">↗</span></div>
+        <img src="assets/projects/nexora/storefront.png" alt="NEXORA e-commerce storefront" width="1440" height="900" fetchpriority="high">
+        <div class="preview-caption"><span><strong>NEXORA</strong><small>Full-stack technology e-commerce</small></span><span class="round-arrow" aria-hidden="true">↗</span></div>
+      </a>
     </section>
-
-    <section>
-      <h2>My Projects</h2>
-
-     
-<article>
-  <h3>UI-FoodHub</h3>
-  <p>
-    A restaurant ordering and inventory management web application
-    featuring a searchable food menu, category filters, a shopping cart,
-    and a staff dashboard for order and inventory management.
-  </p>
-  <a href="https://github.com/TERRYKRIZZ/UI-FoodHub" target="_blank" rel="noopener noreferrer">View on GitHub</a>
-  <a href="https://ui-food-hub.vercel.app" target="_blank" rel="noopener noreferrer">Live Demo</a>
-</article>
-
-      
-<article>
-  <h3>MaintainalUI</h3>
-  <p>
-    A facilities management web application focused on equipment
-    maintenance scheduling and organising maintenance-related workflows.
-  </p>
-  <a href="https://github.com/TERRYKRIZZ/maintainalui" target="_blank" rel="noopener noreferrer">View on GitHub</a>
-  <a href="https://maintainalui.vercel.app" target="_blank" rel="noopener noreferrer">Live Demo</a>
-</article>
-
-
-<article>
-  <h3>The Amara Celebration</h3>
-  <p>
-    An event website and guest management platform featuring an
-    administrative dashboard, Firebase Authentication, and Firestore
-    guest record management. Public RSVP integration is still in development.
-  </p>
-  <p><span class="status-badge">In Development</span></p>
-</article>
-
-
-      <article>
-        <h3>EverAfter</h3>
-        <p>A wedding invitation and guest management platform.</p>
-        <p>Repository: Private — available for demonstration when appropriate.</p>
+    <section id="projects" class="section container">
+      <div class="section-heading"><div><p class="eyebrow">Portfolio</p><h2>Selected projects</h2></div><p>Practical applications developed through hands-on learning, design and problem-solving.</p></div>
+      <article class="featured project-card" id="nexora">
+        <div class="featured-top">
+          <div class="featured-copy">
+            <p class="eyebrow">Featured project</p>
+            <h3>NEXORA</h3>
+            <p class="project-subtitle">Technology e-commerce platform</p>
+            <p>A full-stack online store with customer shopping flows, role-based admin and staff dashboards, inventory management, order processing and Paystack test payments.</p>
+            <ul class="feature-list"><li>Product catalogue, shopping cart and checkout</li><li>Authentication and role-based access</li><li>Inventory and order management</li><li>Payment verification, webhooks and reconciliation</li><li>Newsletter and customer support pages</li></ul>
+            <div class="tags"><span>React</span><span>TypeScript</span><span>Firebase</span><span>Express</span><span>Paystack</span></div>
+            <div class="actions"><a class="button primary" href="https://nexora-sooty-three.vercel.app/" target="_blank" rel="noopener noreferrer">Live demo ↗</a><a class="button secondary" href="#nexora-gallery">View screenshots ↓</a></div>
+            <p class="note">Demo environment · Test payments only · Source repository is private.</p>
+          </div>
+          <div class="featured-media">
+            <div class="gallery-frame"><img id="gallery-main" src="assets/projects/nexora/admin-dashboard.png" alt="NEXORA administrative dashboard" width="1440" height="900" loading="lazy"></div>
+            <div class="gallery-caption"><span id="gallery-caption">Administration dashboard</span><button id="gallery-open" type="button" class="text-button" hidden>Enlarge ↗</button></div>
+            <div id="nexora-gallery" class="gallery-thumbs" aria-label="NEXORA screenshots">
+              <a href="assets/projects/nexora/admin-dashboard.png" data-caption="Administration dashboard" data-alt="NEXORA administrative dashboard" class="thumb active" aria-current="true"><img src="assets/projects/nexora/admin-dashboard.png" alt="Administration dashboard" loading="lazy"><span>Admin</span></a>
+              <a href="assets/projects/nexora/storefront.png" data-caption="Storefront" data-alt="NEXORA customer storefront" class="thumb"><img src="assets/projects/nexora/storefront.png" alt="Storefront" loading="lazy"><span>Storefront</span></a>
+              <a href="assets/projects/nexora/product-catalogue.png" data-caption="Product catalogue" data-alt="NEXORA product catalogue" class="thumb"><img src="assets/projects/nexora/product-catalogue.png" alt="Product catalogue" loading="lazy"><span>Catalogue</span></a>
+              <a href="assets/projects/nexora/product-details.png" data-caption="Product details" data-alt="NEXORA product details page" class="thumb"><img src="assets/projects/nexora/product-details.png" alt="Product details" loading="lazy"><span>Product</span></a>
+              <a href="assets/projects/nexora/shopping-cart.png" data-caption="Shopping cart" data-alt="NEXORA customer shopping cart" class="thumb"><img src="assets/projects/nexora/shopping-cart.png" alt="Shopping cart" loading="lazy"><span>Cart</span></a>
+              <a href="assets/projects/nexora/inventory.png" data-caption="Inventory management" data-alt="NEXORA inventory management interface" class="thumb"><img src="assets/projects/nexora/inventory.png" alt="Inventory management" loading="lazy"><span>Inventory</span></a>
+              <a href="assets/projects/nexora/staff-dashboard.png" data-caption="Staff dashboard" data-alt="NEXORA staff dashboard" class="thumb"><img src="assets/projects/nexora/staff-dashboard.png" alt="Staff dashboard" loading="lazy"><span>Staff</span></a>
+              <a href="assets/projects/nexora/newsletter.png" data-caption="Newsletter" data-alt="NEXORA newsletter interface" class="thumb"><img src="assets/projects/nexora/newsletter.png" alt="Newsletter" loading="lazy"><span>Newsletter</span></a>
+            </div>
+          </div>
+        </div>
+        <div class="case-study"><div><h4>Engineering highlights</h4><p>Designed the application around distinct customer, staff and admin workflows, integrating payment and inventory operations across the frontend and backend.</p></div><div class="metric"><strong>172</strong><span>Automated tests passed in a previous test run</span></div><div class="metric"><strong>94.15%</strong><span>Image asset size reduction during optimisation</span></div></div>
       </article>
+      <div class="project-grid">
+        <article class="project-card compact"><div class="project-icon food" aria-hidden="true">FH</div><h3>UI-FoodHub</h3><p>Restaurant ordering and inventory management with searchable menus, category filters, shopping cart and staff order workflows.</p><div class="tags"><span>Web application</span><span>Inventory</span></div><div class="project-links"><a href="https://ui-food-hub.vercel.app" target="_blank" rel="noopener noreferrer">Live demo ↗</a><a href="https://github.com/TERRYKRIZZ/UI-FoodHub" target="_blank" rel="noopener noreferrer">Source code ↗</a></div></article>
+        <article class="project-card compact"><div class="project-icon maintain" aria-hidden="true">MU</div><h3>MaintainalUI</h3><p>Facilities management application for equipment maintenance scheduling and organising maintenance-related workflows.</p><div class="tags"><span>React</span><span>Supabase</span></div><div class="project-links"><a href="https://maintainalui.vercel.app" target="_blank" rel="noopener noreferrer">Live demo ↗</a><a href="https://github.com/TERRYKRIZZ/maintainalui" target="_blank" rel="noopener noreferrer">Source code ↗</a></div></article>
+        <article class="project-card compact"><div class="project-icon amara" aria-hidden="true">AC</div><h3>The Amara Celebration</h3><p>Event website and guest management with a Firebase-authenticated administrative dashboard and Firestore guest records.</p><div class="tags"><span>Firebase</span><span>Guest management</span></div><p class="note">Public RSVP integration in development.</p></article>
+        <article class="project-card compact"><div class="project-icon ever" aria-hidden="true">EA</div><h3>EverAfter</h3><p>Wedding invitation and guest management platform designed around a memorable digital event experience.</p><div class="tags"><span>React</span><span>Vite</span></div><p class="note">Private repository · Demonstration on request.</p></article>
+        <article class="project-card compact"><div class="project-icon ora" aria-hidden="true">OL</div><h3>ORALUXE</h3><p>Fashion e-commerce project exploring an online shopping experience and store management.</p><div class="tags"><span>E-commerce</span><span>Web application</span></div><p class="note">Project showcase in preparation.</p></article>
+      </div>
     </section>
-
-    <section>
-      <h2>Skills</h2>
-      <p>HTML, CSS, JavaScript, React, Vite, Git, GitHub and VS Code.</p>
-      <p>UI/UX design fundamentals and beginner-level Microsoft Excel.</p>
+    <section id="about" class="section container two-column">
+      <div><p class="eyebrow">About me</p><h2>Design-minded.<br>Curious about technology.</h2><p>I’m a Computer Science student at the University of Ibadan, building practical web applications and user-friendly digital experiences. I enjoy learning through projects and solving everyday problems with technology.</p><p>My interests span frontend development, full-stack applications and UI/UX design.</p></div>
+      <div class="experience card"><h3>Education &amp; experience</h3><div class="timeline"><div><span class="timeline-dot"></span><p class="date">Currently studying</p><h4>B.Sc. Computer Science</h4><p>University of Ibadan</p></div><div><span class="timeline-dot"></span><p class="date">2025 · Three months</p><h4>SIWES Industrial Training</h4><p>Alpinesbolt Limited · UI/UX design</p></div></div></div>
     </section>
-
-    <section>
-      <h2>Education & Experience</h2>
-      <p>B.Sc. Computer Science, University of Ibadan — currently studying.</p>
-      <p>SIWES industrial training at Alpinesbolt Limited, 2025 — three months, focused on UI/UX design.</p>
+    <section id="skills" class="section container">
+      <div class="section-heading"><div><p class="eyebrow">Technical skills</p><h2>Tools I work with</h2></div></div>
+      <div class="skill-grid"><div class="card"><h3>Frontend development</h3><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>TypeScript</span><span>React</span><span>Vite</span></div></div><div class="card"><h3>Backend &amp; data</h3><div class="tags"><span>Node.js</span><span>Express</span><span>Firebase</span><span>Firestore</span><span>Supabase</span><span>REST APIs</span></div></div><div class="card"><h3>Tools &amp; design</h3><div class="tags"><span>Git</span><span>GitHub</span><span>VS Code</span><span>Vercel</span><span>Render</span><span>UI/UX fundamentals</span><span>Excel (beginner)</span></div></div></div>
     </section>
-
-    <section>
-      <h2>Contact Me</h2>
-      <p>Email: <a href="mailto:Afrokany@gmail.com">Afrokany@gmail.com</a></p>
-      <p>WhatsApp: <a href="https://wa.me/2349065570697" target="_blank" rel="noopener noreferrer">+234 906 557 0697</a></p>
-      <p>GitHub: <a href="https://github.com/TERRYKRIZZ">TERRYKRIZZ</a></p>
+    <section id="contact" class="section container">
+      <div class="contact-panel"><div><p class="eyebrow">Get in touch</p><h2>Let’s build something useful.</h2><p>I’m happy to discuss projects, learning opportunities and collaborations.</p></div><div class="contact-actions"><a class="button primary" href="mailto:Tobilobaoluwagbemi332@gmail.com">Email me ↗</a><a class="button secondary" href="https://wa.me/2349065570697" target="_blank" rel="noopener noreferrer">WhatsApp ↗</a><a class="contact-email" href="mailto:Tobilobaoluwagbemi332@gmail.com">Tobilobaoluwagbemi332@gmail.com</a></div></div>
     </section>
   </main>
-
-  <footer>
-    <p>&copy; 2026 Tobiloba Emmanuel. All rights reserved.</p>
-  </footer>
+  <footer class="container footer"><p>© <span id="year">2026</span> Tobiloba Emmanuel.</p><a href="https://github.com/TERRYKRIZZ" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="#home">Back to top ↑</a></footer>
+  <dialog id="gallery-dialog" aria-label="Enlarged project screenshot"><div class="dialog-top"><span id="dialog-caption"></span><button id="gallery-close" type="button" class="button secondary">Close ×</button></div><img id="dialog-image" alt=""></dialog>
 </body>
 </html>
+
+

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <rect x="2" y="2" width="96" height="96" rx="23"
+        fill="#17273d" stroke="#314765" stroke-width="2"/>
+  <text x="50" y="63" font-size="39" font-weight="900"
+        font-family="Arial, sans-serif" fill="#f4f8ff"
+        text-anchor="middle">TE<tspan fill="#92baff">.</tspan></text>
+</svg>
